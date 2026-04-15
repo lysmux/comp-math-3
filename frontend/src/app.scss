@@ -1,0 +1,97 @@
+:root {
+  --bg-main: #f4f8f7;
+  --bg-surface: #ffffff;
+  --bg-soft: #eef6f4;
+  --text-primary: #1f2937;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+  --border-default: #d7e3e0;
+  --border-strong: #b9cfca;
+  --accent: #0f766e;
+  --accent-strong: #115e59;
+  --accent-soft: #ccfbf1;
+  --success-bg: #ecfdf5;
+  --success-border: #86efac;
+  --success-text: #166534;
+  --error-bg: #fff7ed;
+  --error-border: #fed7aa;
+  --error-text: #b40909;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --shadow-sm: 0 6px 20px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 16px 40px rgba(67, 56, 202, 0.12);
+}
+
+[data-theme='dark'] {
+  --bg-main: #0f1717;
+  --bg-surface: #162222;
+  --bg-soft: #1d2d2d;
+  --text-primary: #e5f3f0;
+  --text-secondary: #b4cac6;
+  --text-muted: #90aaa5;
+  --border-default: #29403d;
+  --border-strong: #355551;
+  --accent: #2dd4bf;
+  --accent-strong: #14b8a6;
+  --accent-soft: rgba(45, 212, 191, 0.18);
+  --success-bg: #163727;
+  --success-border: #2f6b48;
+  --success-text: #a7f3d0;
+  --error-bg: #3b2a17;
+  --error-border: #801028;
+  --error-text: #fdba74;
+  --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 18px 42px rgba(0, 0, 0, 0.45);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  font-family: Inter, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text-primary);
+  background:
+    radial-gradient(circle at 12% 18%, rgba(20, 184, 166, 0.15), transparent 35%),
+    radial-gradient(circle at 88% 5%, rgba(245, 158, 11, 0.12), transparent 30%),
+    var(--bg-main);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+input:focus-visible,
+select:focus-visible,
+button:focus-visible {
+  outline: 2px solid rgba(20, 184, 166, 0.35);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--text-muted) 40%, transparent);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
